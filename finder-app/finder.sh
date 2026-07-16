@@ -15,4 +15,4 @@ fi
 num_files=$(find "$filesdir" -type f | wc -l)
 num_matching_lines=$(grep -r "$searchstr" "$filesdir" 2>/dev/null | wc -l)
 
-echo "Found $num_files files and $num_matching_lines matching lines"
+echo "The number of files are $num_files and the number of matching lines are $num_matching_lines"
